@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTAINER */
+.todo-app {
+    background: #fff;
+    width: 380px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* INPUT */
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.input-box button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* SEARCH */
+.search-box input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* LIST */
+ul {
+    list-style: none;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+li {
+    background: #f7f7f7;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: #ececec;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* ACTIONS */
+.actions i {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.actions i:hover {
+    color: #667eea;
+}
+
+/* RESPONSIVE */
+@media(max-width:400px) {
+    .todo-app {
+        width: 90%;
+    }
+}
